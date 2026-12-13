@@ -1,0 +1,58 @@
+{
+  "Jiangsu": {
+    "rx5_change": 1.0236528461644656,
+    "cdd_change": 1.1065292096219932,
+    "tx_change": 1.3008181666666658,
+    "tx90p_per_degree": 10.352264557872035,
+    "hotdry_per_degree": 16.820512820512818
+  },
+  "Zhejiang": {
+    "rx5_change": 1.0838430413098712,
+    "cdd_change": 0.893175074183976,
+    "tx_change": 1.2767219999999995,
+    "tx90p_per_degree": 9.765156961418644,
+    "hotdry_per_degree": 14.589743589743591
+  },
+  "Anhui": {
+    "rx5_change": 1.2294475541494283,
+    "cdd_change": 0.987679671457905,
+    "tx_change": 1.3713698333333362,
+    "tx90p_per_degree": 8.938413611310807,
+    "hotdry_per_degree": 15.346153846153847
+  },
+  "Jiangxi": {
+    "rx5_change": 1.0407773728960612,
+    "cdd_change": 0.9844236760124613,
+    "tx_change": 1.2363309999999998,
+    "tx90p_per_degree": 9.273903666427032,
+    "hotdry_per_degree": 14.551282051282051
+  },
+  "Hubei": {
+    "rx5_change": 1.0761962030753374,
+    "cdd_change": 1.0320284697508897,
+    "tx_change": 1.2556533333333313,
+    "tx90p_per_degree": 10.244428468727534,
+    "hotdry_per_degree": 16.46153846153846
+  },
+  "Hunan": {
+    "rx5_change": 1.0766702484040203,
+    "cdd_change": 1.008,
+    "tx_change": 1.2480533333333312,
+    "tx90p_per_degree": 8.74071411454589,
+    "hotdry_per_degree": 13.743589743589745
+  },
+  "Sichuan": {
+    "rx5_change": 0.9783242489542403,
+    "cdd_change": 1.0111111111111113,
+    "tx_change": 1.6333103333333376,
+    "tx90p_per_degree": 8.614905343877307,
+    "hotdry_per_degree": 12.192307692307693
+  },
+  "Chongqing": {
+    "rx5_change": 1.0200990507635161,
+    "cdd_change": 1.0,
+    "tx_change": 1.3652718333333347,
+    "tx90p_per_degree": 7.704289479990415,
+    "hotdry_per_degree": 11.91025641025641
+  }
+}
